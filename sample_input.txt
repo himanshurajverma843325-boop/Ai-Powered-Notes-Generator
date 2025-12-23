@@ -1,0 +1,5 @@
+Artificial Intelligence is transforming the world.
+It enables machines to learn from data and make decisions.
+AI is widely used in healthcare, education, and automation.
+Machine learning is a subset of artificial intelligence.
+Deep learning uses neural networks with multiple layers.
